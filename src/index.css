@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom animation */
+@keyframes bloomFall {
+  0% { opacity:1; transform: translateY(0) scale(0.3); }
+  100% { opacity:0; transform: translateY(300px) scale(1); }
+}
+
+.animate-bloom {
+  animation: bloomFall 2.5s ease-out forwards;
+}
